@@ -1,0 +1,1 @@
+{"name":"claude-code-plugin-suite-marketplace","owner":{"name":"uq3095-rgb"},"metadata":{"description":"A focused marketplace containing the Claude Code Plugin Suite.","version":"0.1.0"},"plugins":[{"name":"claude-code-plugin-suite","source":"./","description":"Repository auditing, engineering review, and plugin-authoring workflows.","version":"0.1.0","strict":true}]}
