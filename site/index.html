@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Claude Code Plugin Suite — مجموعة أدوات هندسية لمراجعة المستودعات، تدقيق الأمان، وإنشاء إضافات Claude Code.">
+  <title>Claude Code Plugin Suite — Engineering Toolkit</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Claude Code Plugin Suite">
+      <span class="brand-mark">C<span>+</span></span><span>PLUGIN <b>SUITE</b></span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#features" data-ar="المكونات" data-en="Components">المكونات</a>
+      <a href="#workflow" data-ar="طريقة العمل" data-en="Workflow">طريقة العمل</a>
+      <a href="#install" data-ar="التثبيت" data-en="Install">التثبيت</a>
+    </nav>
+    <div class="top-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="github-link" href="https://github.com/uq3095-rgb/claude-code-plugin-suite" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span><span data-ar="إضافة مستقلة لـ Claude Code" data-en="A standalone Claude Code plugin">إضافة مستقلة لـ Claude Code</span></div>
+        <h1 data-ar="هندسة أوضح.<br><em>مراجعة أعمق.</em><br>تطوير أكثر أماناً." data-en="Sharper engineering.<br><em>Deeper reviews.</em><br>Safer development.">هندسة أوضح.<br><em>مراجعة أعمق.</em><br>تطوير أكثر أماناً.</h1>
+        <p class="hero-lead" data-ar="مجموعة أدوات عملية لتحليل المستودعات البرمجية، ومراجعة جودة التنفيذ والأمان، وبناء إضافات Claude Code وفق بنية واضحة وقابلة للتحقق." data-en="A practical toolkit for repository audits, engineering and security reviews, and building Claude Code plugins with clear, verifiable structure.">مجموعة أدوات عملية لتحليل المستودعات البرمجية، ومراجعة جودة التنفيذ والأمان، وبناء إضافات Claude Code وفق بنية واضحة وقابلة للتحقق.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#install"><span data-ar="ابدأ التثبيت" data-en="Get started">ابدأ التثبيت</span><b>←</b></a>
+          <a class="button secondary" href="https://github.com/uq3095-rgb/claude-code-plugin-suite" target="_blank" rel="noreferrer"><span data-ar="استعرض المستودع" data-en="Explore repository">استعرض المستودع</span><b>↗</b></a>
+        </div>
+        <div class="hero-meta"><span><i class="dot green"></i> MIT License</span><span><i class="dot blue"></i> Node.js 20+</span><span><i class="dot violet"></i> No dependencies</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Plugin architecture preview">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-card">
+          <div class="core-top"><span class="window-dots"><i></i><i></i><i></i></span><span>PLUGIN ARCHITECTURE</span><span class="live-tag">READY</span></div>
+          <div class="core-logo">C<span>+</span></div>
+          <div class="core-name">CLAUDE CODE<br><strong>PLUGIN SUITE</strong></div>
+          <div class="core-line"></div>
+          <div class="mini-grid"><span>SKILLS <b>02</b></span><span>AGENTS <b>02</b></span><span>HOOKS <b>01</b></span></div>
+        </div>
+        <div class="float-chip chip-one"><span class="chip-icon">⌘</span><span><b>Repository Audit</b><small>Evidence-based analysis</small></span></div>
+        <div class="float-chip chip-two"><span class="chip-icon shield">◇</span><span><b>Security Review</b><small>Read-only by default</small></span></div>
+        <div class="visual-caption">BUILT FOR CLAUDE CODE <span>·</span> VERSION 0.1.0</div>
+      </div>
+    </section>
+
+    <section class="stats shell" aria-label="Project summary">
+      <div><strong>02</strong><span data-ar="مهارات متخصصة" data-en="Focused skills">مهارات متخصصة</span></div>
+      <div><strong>02</strong><span data-ar="وكلاء مراجعة" data-en="Review agents">وكلاء مراجعة</span></div>
+      <div><strong>01</strong><span data-ar="خطاف بدء جلسة" data-en="Session hook">خطاف بدء جلسة</span></div>
+      <div><strong>0</strong><span data-ar="اعتماديات خارجية" data-en="External dependencies">اعتماديات خارجية</span></div>
+    </section>
+
+    <section class="section shell" id="features">
+      <div class="section-heading"><div><div class="kicker" data-ar="مكونات الحزمة" data-en="WHAT'S INCLUDED">مكونات الحزمة</div><h2 data-ar="كل أداة لها <em>مهمة واضحة.</em>" data-en="Every tool has <em>a clear job.</em>">كل أداة لها <em>مهمة واضحة.</em></h2></div><p data-ar="مكونات صغيرة ومحددة النطاق، تعمل معاً لتقديم مراجعة هندسية أكثر انضباطاً." data-en="Small, purpose-built components that work together for disciplined engineering reviews.">مكونات صغيرة ومحددة النطاق، تعمل معاً لتقديم مراجعة هندسية أكثر انضباطاً.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><div class="card-index">01 / SKILL</div><div class="feature-icon cyan">⌕</div><h3>Repository Audit</h3><p data-ar="يفحص بنية المستودع والاعتماديات ونقاط الدخول والاختبارات والأمان، ثم ينتج تقريراً مدعوماً بأدلة ومسارات ملفات." data-en="Inspects repository structure, dependencies, entry points, tests, and security, then produces an evidence-backed report with file references.">يفحص بنية المستودع والاعتماديات ونقاط الدخول والاختبارات والأمان، ثم ينتج تقريراً مدعوماً بأدلة ومسارات ملفات.</p><div class="tag-row"><span>Architecture</span><span>Dependencies</span><span>Test coverage</span></div></article>
+        <article class="feature-card"><div class="card-index">02 / SKILL</div><div class="feature-icon violet">✳</div><h3>Plugin Authoring</h3><p data-ar="ينظم إنشاء إضافات Claude Code والتحقق من manifests والمهارات والوكلاء والخطافات." data-en="Structures Claude Code plugin creation and validates manifests, skills, agents, and hooks.">ينظم إنشاء إضافات Claude Code والتحقق من manifests والمهارات والوكلاء والخطافات.</p><div class="tag-row"><span>Manifests</span><span>Packaging</span></div></article>
+        <article class="feature-card"><div class="card-index">03 / AGENT</div><div class="feature-icon blue">⌘</div><h3>Engineering Reviewer</h3><p data-ar="يراجع صحة التنفيذ والموثوقية وقابلية الصيانة وتغطية الاختبارات دون تعديل الملفات." data-en="Reviews correctness, reliability, maintainability, and test coverage without modifying files.">يراجع صحة التنفيذ والموثوقية وقابلية الصيانة وتغطية الاختبارات دون تعديل الملفات.</p><div class="tag-row"><span>Code quality</span><span>Read-only</span></div></article>
+        <article class="feature-card"><div class="card-index">04 / AGENT</div><div class="feature-icon amber">◇</div><h3>Security Reviewer</h3><p data-ar="يركز على الأسرار والصلاحيات وحدود الثقة والتحقق من المدخلات وسلامة التكاملات." data-en="Focuses on secrets, permissions, trust boundaries, input validation, and integration safety.">يركز على الأسرار والصلاحيات وحدود الثقة والتحقق من المدخلات وسلامة التكاملات.</p><div class="tag-row"><span>AppSec</span><span>Threat review</span></div></article>
+        <article class="feature-card feature-hook"><div class="card-index">05 / HOOK</div><div class="hook-preview"><span class="terminal-prompt">›</span><span>SessionStart</span><span class="terminal-status">informational</span></div><h3>Session Start Hook</h3><p data-ar="إشعار بدء بسيط يعرّف Claude بالحزمة. لا يفحص ملفات المشروع ولا يغيّر إعداداته." data-en="A minimal startup notice that introduces the suite. It does not inspect project files or change settings.">إشعار بدء بسيط يعرّف Claude بالحزمة. لا يفحص ملفات المشروع ولا يغيّر إعداداته.</p></article>
+      </div>
+    </section>
+
+    <section class="workflow-band" id="workflow"><div class="shell workflow-inner"><div><div class="kicker" data-ar="منهجية التشغيل" data-en="OPERATING PRINCIPLES">منهجية التشغيل</div><h2 data-ar="الدليل أولاً.<br><em>ثم القرار.</em>" data-en="Evidence first.<br><em>Then decisions.</em>">الدليل أولاً.<br><em>ثم القرار.</em></h2><p data-ar="الحزمة تبدأ بالفحص للقراءة فقط، وتفصل بين الثغرات المؤكدة والمخاطر المحتملة وما لم يتم التحقق منه." data-en="The suite starts with read-only inspection and separates confirmed issues, potential risks, and unverified areas.">الحزمة تبدأ بالفحص للقراءة فقط، وتفصل بين الثغرات المؤكدة والمخاطر المحتملة وما لم يتم التحقق منه.</p></div><div class="principles"><div><b>01</b><span><strong data-ar="الفحص قبل التعديل" data-en="Inspect before editing">الفحص قبل التعديل</strong><small data-ar="لا تغييرات تلقائية على ملفات المشروع." data-en="No automatic project-file changes.">لا تغييرات تلقائية على ملفات المشروع.</small></span></div><div><b>02</b><span><strong data-ar="أدلة قابلة للتتبع" data-en="Traceable evidence">أدلة قابلة للتتبع</strong><small data-ar="كل نتيجة مرتبطة بملف أو سلوك مرصود." data-en="Findings tied to files or observed behavior.">كل نتيجة مرتبطة بملف أو سلوك مرصود.</small></span></div><div><b>03</b><span><strong data-ar="لا ادعاء دون اختبار" data-en="No claims without tests">لا ادعاء دون اختبار</strong><small data-ar="تمييز واضح بين الفحص الثابت واختبار التشغيل." data-en="Static checks are distinguished from runtime tests.">تمييز واضح بين الفحص الثابت واختبار التشغيل.</small></span></div></div></div></section>
+
+    <section class="section shell install-section" id="install">
+      <div class="section-heading"><div><div class="kicker" data-ar="التثبيت" data-en="INSTALLATION">التثبيت</div><h2 data-ar="ابدأ خلال <em>دقيقة.</em>" data-en="Get started in <em>minutes.</em>">ابدأ خلال <em>دقيقة.</em></h2></div><p data-ar="أضف السوق إلى Claude Code ثم ثبّت الإضافة. لا توجد مفاتيح API أو خدمات خارجية مطلوبة." data-en="Add the marketplace to Claude Code, then install the plugin. No API keys or external services required.">أضف السوق إلى Claude Code ثم ثبّت الإضافة. لا توجد مفاتيح API أو خدمات خارجية مطلوبة.</p></div>
+      <div class="install-panel">
+        <div class="install-tabs"><span class="active">Claude Code CLI</span><span>Marketplace</span><span class="version">v0.1.0</span></div>
+        <div class="command"><div><small>01 — ADD MARKETPLACE</small><code>/plugin marketplace add uq3095-rgb/claude-code-plugin-suite</code></div><button class="copy-btn" data-copy="/plugin marketplace add uq3095-rgb/claude-code-plugin-suite" aria-label="Copy command">COPY</button></div>
+        <div class="command"><div><small>02 — INSTALL PLUGIN</small><code>/plugin install claude-code-plugin-suite@claude-code-plugin-suite-marketplace</code></div><button class="copy-btn" data-copy="/plugin install claude-code-plugin-suite@claude-code-plugin-suite-marketplace" aria-label="Copy command">COPY</button></div>
+        <div class="command verify-command"><div><small>03 — VERIFY COMPONENTS</small><code>/plugin&nbsp;&nbsp; /skills&nbsp;&nbsp; /agents</code></div><button class="copy-btn" data-copy="/plugin&#10;/skills&#10;/agents" aria-label="Copy commands">COPY</button></div>
+        <div class="install-foot"><span><i class="dot green"></i><span data-ar="مفتوح المصدر — MIT" data-en="Open source — MIT">مفتوح المصدر — MIT</span></span><a href="https://github.com/uq3095-rgb/claude-code-plugin-suite" target="_blank" rel="noreferrer">View source ↗</a></div>
+      </div>
+    </section>
+
+    <section class="cta shell"><div class="cta-orb"></div><div class="kicker" data-ar="ابدأ من المستودع" data-en="START FROM THE REPOSITORY">ابدأ من المستودع</div><h2 data-ar="اجعل مراجعاتك الهندسية<br><em>أكثر منهجية.</em>" data-en="Make engineering reviews<br><em>more systematic.</em>">اجعل مراجعاتك الهندسية<br><em>أكثر منهجية.</em></h2><a class="button primary" href="https://github.com/uq3095-rgb/claude-code-plugin-suite" target="_blank" rel="noreferrer"><span data-ar="افتح المشروع على GitHub" data-en="Open project on GitHub">افتح المشروع على GitHub</span><b>↗</b></a></section>
+  </main>
+  <footer class="footer shell"><a class="brand" href="#home"><span class="brand-mark">C<span>+</span></span><span>PLUGIN <b>SUITE</b></span></a><span>© 2026 Claude Code Plugin Suite · MIT</span><a href="https://github.com/uq3095-rgb/claude-code-plugin-suite" target="_blank" rel="noreferrer">GitHub ↗</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard</div>
+  <script src="./app.js"></script>
+</body>
+</html>
