@@ -47,3 +47,12 @@ npm run validate
 ```
 
 MIT License. See `LICENSE`.
+
+
+## Website
+
+The standalone project website is built from `site/` and is deployed with GitHub Pages through the workflow in `.github/workflows/pages.yml`.
+
+- Expected URL: https://uq3095-rgb.github.io/claude-code-plugin-suite/
+- The first deployment requires GitHub Pages to be enabled with **GitHub Actions** as the build and deployment source in repository Settings → Pages.
+- The workflow deploys the static site on changes under `site/` or to the workflow itself.
